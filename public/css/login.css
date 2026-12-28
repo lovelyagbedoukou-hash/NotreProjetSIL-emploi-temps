@@ -1,0 +1,113 @@
+:root {
+    --ink: #192c27;
+    --muted: #68746f;
+    --paper: #f6f7f2;
+    --white: #fff;
+    --green: #2c6b52;
+    --green-dark: #1d4b3a;
+    --orange: #e78351;
+    --line: #e4e8df;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", sans-serif;
+    background-color: var(--paper);
+    color: var(--ink);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-container {
+    background-color: var(--white);
+    width: 380px;
+    padding: 38px;
+    border: 1px solid var(--line);
+    border-radius: 5px;
+    box-shadow: 0 18px 46px rgba(31, 57, 44, 0.1);
+    text-align: center;
+}
+
+.login-container h1 {
+    color: var(--green-dark);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 32px;
+    font-weight: 400;
+    margin-bottom: 12px;
+}
+
+.login-container p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.form-group {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: var(--ink);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    background-color: var(--paper);
+    color: var(--ink);
+    outline: none;
+    font-size: 13px;
+}
+
+.form-group input:focus {
+    border-color: var(--green);
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    background-color: var(--green-dark);
+    color: var(--white);
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 700;
+    transition: background 160ms ease;
+}
+
+button:hover {
+    background-color: var(--green);
+}
+
+.login-container a {
+    display: inline-block;
+    margin-top: 22px;
+    color: var(--green-dark);
+    font-size: 12px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.login-container a:hover {
+    color: var(--orange);
+}
+
+#message {
+    margin-top: 15px;
+}
