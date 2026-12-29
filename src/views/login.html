@@ -3,24 +3,32 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Connexion - Emploi du temps</title>
+    <title>Connexion - NotreProjetSIL</title>
+
+    <link rel="stylesheet" href="../../public/css/navbar.css">
     <link rel="stylesheet" href="../../public/css/login.css">
+    <link rel="stylesheet" href="../../public/css/footer.css">
 </head>
 <body>
 
-    <div class="login-container">
+    <!-- Emplacement du menu -->
+    <div id="navbar-container"></div>
+
+    <main class="login-container">
         <h1>Bienvenue !</h1>
         <p>Connectez-vous pour accéder à votre espace étudiant.</p>
 
         <form id="loginForm">
             <div class="form-group">
                 <label for="email">Adresse e-mail</label>
-                <input type="email" id="email" placeholder="Entrez votre e-mail" required>
+                <input type="email" id="email"
+                    placeholder="Entrez votre e-mail" required>
             </div>
 
             <div class="form-group">
                 <label for="password">Mot de passe</label>
-                <input type="password" id="password" placeholder="Entrez votre mot de passe" required>
+                <input type="password" id="password"
+                    placeholder="Entrez votre mot de passe" required>
             </div>
 
             <button type="submit">Se connecter</button>
@@ -28,9 +36,13 @@
         </form>
 
         <a href="home.html">Retour à l'accueil</a>
-    </div>
+    </main>
+
+    <!-- Emplacement du footer -->
+    <div id="footer-container"></div>
 
     <script src="../../public/js/login.js"></script>
+    <script src="../../public/js/components.js"></script>
+
 </body>
 </html>
-```

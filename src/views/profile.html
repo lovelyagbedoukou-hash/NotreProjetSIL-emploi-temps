@@ -4,20 +4,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mon profil - Emploi du temps</title>
+
+    <title>Mon profil - NotreProjetSIL</title>
+
+    <link rel="stylesheet" href="../../public/css/navbar.css">
     <link rel="stylesheet" href="../../public/css/profile.css">
+    <link rel="stylesheet" href="../../public/css/footer.css">
 </head>
 <body>
 
-    <header class="profile-header">
-        <a href="home.html" class="brand">
-            <span class="brand-mark">E</span>
-            <span>Emploi du temps</span>
-        </a>
+    <!-- Menu de navigation -->
+    <div id="navbar-container"></div>
 
-        <a href="home.html" class="back-link">Retour à l'accueil</a>
-    </header>
-
+    <!-- Contenu du profil -->
     <main class="profile-container">
 
         <section class="profile-heading">
@@ -42,6 +41,7 @@
             <h2>Informations personnelles</h2>
 
             <div class="details-grid">
+
                 <div class="detail-item">
                     <span>Nom complet</span>
                     <strong>Étudiant Exemple</strong>
@@ -61,17 +61,19 @@
                     <span>Niveau d'étude</span>
                     <strong>Licence 3</strong>
                 </div>
-            </div>
 
+            </div>
         </section>
 
         <a href="login.html" class="logout-button">Se déconnecter</a>
 
     </main>
 
-    <footer class="profile-footer">
-        <p>© 2026 Emploi du temps - Tous droits réservés.</p>
-    </footer>
+    <!-- Footer commun -->
+    <div id="footer-container"></div>
+
+    <!-- Chargement du menu et du footer -->
+    <script src="../../public/js/components.js"></script>
 
 </body>
 </html>

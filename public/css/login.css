@@ -1,3 +1,4 @@
+
 :root {
     --ink: #192c27;
     --muted: #68746f;
@@ -21,13 +22,20 @@ body {
     color: var(--ink);
     min-height: 100vh;
     display: flex;
-    justify-content: center;
-    align-items: center;
+    flex-direction: column;
 }
 
+/* Menu de navigation */
+#navbar-container {
+    width: 100%;
+}
+
+/* Formulaire de connexion */
 .login-container {
     background-color: var(--white);
     width: 380px;
+    max-width: 90%;
+    margin: 60px auto;
     padding: 38px;
     border: 1px solid var(--line);
     border-radius: 5px;
@@ -110,4 +118,10 @@ button:hover {
 
 #message {
     margin-top: 15px;
+}
+
+/* Footer en bas de la page */
+#footer-container {
+    width: 100%;
+    margin-top: auto;
 }

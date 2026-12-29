@@ -1,40 +1,91 @@
-
-.footer {
-    background-color: #1d4b3a;
-    color: #ffffff;
-    padding: 40px 20px 20px;
-    text-align: center;
-    margin-top: 40px;
+:root {
+    --ink: #192c27;
+    --muted: #68746f;
+    --green: #2c6b52;
+    --green-dark: #1d4b3a;
+    --orange: #e78351;
+    --paper: #f6f7f2;
 }
 
-.footer-content h2 {
-    color: #e78351;
-    margin-bottom: 10px;
-}
-
-.footer-content p {
-    margin: 10px 0;
-}
-
-.footer-links {
+/* Pied de page commun */
+.site-footer {
+    min-height: 78px;
     display: flex;
-    justify-content: center;
-    gap: 25px;
-    margin: 25px 0;
+    align-items: center;
+    justify-content: space-between;
     flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px 40px;
+    background: #eef1e9;
+    color: #637069;
+    font-size: 10px;
+    width: 100%;
 }
 
-.footer-links a {
-    color: #ffffff;
+/* Logo */
+.footer-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--ink);
+    font-size: 13px;
+    font-weight: 750;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.brand-mark {
+    width: 27px;
+    height: 27px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px 8px 8px 2px;
+    background: var(--green);
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.brand-accent {
+    color: var(--orange);
+}
+
+/* Liens du footer */
+.footer-navigation {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.footer-navigation a,
+.site-footer > a:last-child {
+    color: var(--green-dark);
+    font-weight: 700;
     text-decoration: none;
 }
 
-.footer-links a:hover {
-    color: #e78351;
+.footer-navigation a:hover,
+.site-footer > a:last-child:hover {
+    color: var(--orange);
 }
 
-.copyright {
-    border-top: 1px solid rgba(255, 255, 255, 0.2);
-    padding-top: 15px;
-    font-size: 14px;
+/* Texte */
+.site-footer p {
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* Adaptation aux petits écrans */
+@media (max-width: 700px) {
+    .site-footer {
+        flex-direction: column;
+        text-align: center;
+        padding: 25px 15px;
+    }
+
+    .footer-navigation {
+        justify-content: center;
+    }
 }

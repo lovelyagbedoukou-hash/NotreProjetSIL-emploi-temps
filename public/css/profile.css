@@ -20,53 +20,26 @@ body {
     font-family: "Segoe UI", sans-serif;
     background-color: var(--paper);
     color: var(--ink);
-}
-
-.profile-header {
-    min-height: 78px;
-    padding: 0 7%;
+    min-height: 100vh;
     display: flex;
-    align-items: center;
-    justify-content: space-between;
-    background-color: var(--white);
-    border-bottom: 1px solid var(--line);
+    flex-direction: column;
 }
 
-.brand {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    color: var(--ink);
-    text-decoration: none;
-    font-weight: 750;
+/* Menu et footer communs */
+#navbar-container {
+    width: 100%;
 }
 
-.brand-mark {
-    width: 34px;
-    height: 34px;
-    display: grid;
-    place-items: center;
-    border-radius: 10px 10px 10px 3px;
-    background-color: var(--green-dark);
-    color: var(--white);
-    font-family: Georgia, serif;
-    font-size: 20px;
+#footer-container {
+    width: 100%;
+    margin-top: auto;
 }
 
-.back-link {
-    color: var(--green-dark);
-    text-decoration: none;
-    font-size: 13px;
-    font-weight: 700;
-}
-
-.back-link:hover {
-    color: var(--orange);
-}
-
+/* Contenu du profil */
 .profile-container {
     width: min(850px, calc(100% - 40px));
     margin: 55px auto;
+    flex: 1;
 }
 
 .profile-heading {
@@ -188,19 +161,7 @@ body {
     color: var(--white);
 }
 
-.profile-footer {
-    padding: 22px;
-    background-color: #eef1e9;
-    color: var(--muted);
-    text-align: center;
-    font-size: 11px;
-}
-
 @media (max-width: 600px) {
-    .profile-header {
-        padding: 0 20px;
-    }
-
     .profile-container {
         margin: 35px auto;
     }
