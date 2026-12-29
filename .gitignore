@@ -1,18 +1,20 @@
-# Build and Release Folders
-bin-debug/
-bin-release/
-[Oo]bj/
-[Bb]in/
+# Fichiers temporaires
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
 
-# Other files and folders
-.settings/
+# Dossiers des éditeurs
+.vscode/
+.idea/
 
-# Executables
-*.swf
-*.air
-*.ipa
-*.apk
+# Dépendances JavaScript
+node_modules/
 
-# Project files, i.e. `.project`, `.actionScriptProperties` and `.flexProperties`
-# should NOT be excluded as they contain compiler settings and other important
-# information for Eclipse / Flash Builder.
+# Fichiers de configuration locaux
+.env
+.env.local
+
+# Fichiers générés
+dist/
+build/
